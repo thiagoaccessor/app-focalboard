@@ -1,0 +1,14 @@
+version: "3.3"
+
+services:
+  focalboard:
+    image: mattermost/focalboard
+    container_name: focalboard
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    volumes:
+      - focalboard_data:/data
+
+volumes:
+  focalboard_data:
